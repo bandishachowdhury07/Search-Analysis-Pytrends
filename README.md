@@ -1,6 +1,6 @@
 # 📊 Google Search Trend Analysis (Using Pytrends) 
 
-This end to end project was done using **Jupyter Notebook** in order to analyze Google Search trends with **Pytrends** to uncover:
+This end-to-end project was carried out in **Jupyter Notebook** to analyze Google Search trends using **Pytrends** to uncover:
 - 🌍 Regional popularity  
 - 📅 Yearly changes  
 - 🔄 Seasonality patterns  
@@ -20,3 +20,6 @@ This end to end project was done using **Jupyter Notebook** in order to analyze 
 2.  Open Search-Analysis-Pytrends.ipynb in Jupyter Notebook or JupyterLab.
 
 3.  Run the cells to reproduce the analysis.
+
+
+
